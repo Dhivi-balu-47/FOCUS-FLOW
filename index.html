@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Flow - Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>✨ Focus Flow</h1>
+        <p class="subtitle">Plan your day. Focus on your goals.</p>
+
+        <div class="input-area">
+            <input type="text" id="taskInput" placeholder="Enter your task...">
+            <button onclick="addTask()">+ Add</button>
+        </div>
+
+        <h2>My Tasks</h2>
+        <ul id="taskList"></ul>
+
+        <div class="progress">
+            <h3>Daily Progress</h3>
+            <p id="progressText">0% Completed</p>
+            <div class="bar">
+                <div id="progressBar"></div>
+            </div>
+        </div>
+
+        <div class="timer">
+            <h2>⏱ Focus Timer</h2>
+            <h1 id="timerDisplay">25:00</h1>
+            <div class="timer-buttons">
+                <button onclick="startTimer()">Start</button>
+                <button onclick="pauseTimer()">Pause</button>
+                <button onclick="resetTimer()">Reset</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
